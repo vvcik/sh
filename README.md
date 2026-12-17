@@ -5,7 +5,7 @@
 | 脚本 | 用途 | 一键安装 |
 | --- | --- | --- |
 | `cns-install.sh` | cns 服务端（Rust 重写版，v0.4.3） | `curl -kLO https://raw.githubusercontent.com/vvcik/sh/main/cns-install.sh && sudo bash cns-install.sh` |
-| `mieru-install.sh` | mieru / mita 服务端（v3.40.0） | `curl -fSsLO https://raw.githubusercontent.com/vvcik/sh/main/mieru-install.sh && sudo bash mieru-install.sh` |
+| `mieru-install.sh` | mieru / mita 服务端（v3.41.0） | `curl -fSsLO https://raw.githubusercontent.com/vvcik/sh/main/mieru-install.sh && sudo bash mieru-install.sh` |
 
 ## 说明
 

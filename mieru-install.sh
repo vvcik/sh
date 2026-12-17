@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # mieru / mita 一键安装脚本
-# 基于官方文档 v3.40.0
+# 基于官方文档 v3.41.0
 # https://github.com/vvcik/mieru/blob/main/docs/server-install.md
 #
 # 用法：
@@ -13,7 +13,7 @@
 # 菜单式管理：安装 / 卸载 / 启动 / 停止 / 重启 / 修改配置 / 查看配置 / 查看状态 / 开启 BBR
 set -euo pipefail
 
-VERSION="3.40.0"
+VERSION="3.41.0"
 # 安装包从上游 Release 下载：fork 里没有 Release（0 个），改过去会 404
 REPO="enfein/mieru"
 FORK_REPO="vvcik/mieru"
